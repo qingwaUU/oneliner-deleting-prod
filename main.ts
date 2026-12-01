@@ -1,3 +1,4 @@
+// One-line excuse for deleting prod: the prompt asked if I was sure, and I was.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
